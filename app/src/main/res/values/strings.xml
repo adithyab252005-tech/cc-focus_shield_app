@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Focus Shield</string>
+    <string name="accessibility_service_desc">Enforces anti-distraction overlays and shields focus sessions from addictive applications.</string>
+</resources>
